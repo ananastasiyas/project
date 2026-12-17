@@ -1,0 +1,314 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #ececf4;
+  background: #10111a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #29243b, #10111a 55%);
+  min-height: 100vh;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 48px 24px;
+}
+
+header {
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #bc9cff;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: .16em;
+}
+
+h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  margin: 8px 0;
+}
+
+header p, .hint, #status {
+  color: #bab8c8;
+}
+
+form {
+  background: #20202d;
+  border: 1px solid #393849;
+  padding: 22px;
+  border-radius: 14px;
+}
+
+label {
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+input, select, button {
+  font: inherit;
+}
+
+input, select {
+  background: #15151f;
+  color: white;
+  border: 1px solid #575569;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  color: #fff;
+  background: #7757c5;
+}
+
+button:hover {
+  background: #6444b1;
+}
+
+.hint {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 30px 0 20px;
+  border-bottom: 1px solid #393849;
+}
+
+.tab {
+  background: transparent;
+  color: #bab8c8;
+  border-radius: 0;
+}
+
+.tab.active {
+  color: white;
+  border-bottom: 3px solid #b797ff;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #20202d;
+  border: 1px solid #393849;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background: #333143;
+}
+
+.placeholder {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2 / 3;
+  background: #333143;
+  color: #c7c1d5;
+}
+
+.card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 16px;
+}
+
+h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.card p {
+  color: #c5c2d1;
+  margin: 0 0 16px;
+}
+
+.card button {
+  margin-top: auto;
+}
+
+@media (max-width: 480px) {
+  main {
+  padding: 30px 16px;
+}
+
+.row {
+  flex-direction: column;
+}
+
+
+}
+
+/* Киноэкран и цветовые акценты анаглифных очков */
+body {
+  background: #101015;
+}
+
+header {
+  padding: 28px;
+  border: 2px solid #ececec;
+  border-top: 12px dashed #efefef;
+  border-bottom: 12px dashed #efefef;
+  background: #1c1c22;
+}
+
+header::before {
+  content: "🎞  КИНОКАТАЛОГ  🎞";
+  color: #eee;
+  letter-spacing: .2em;
+}
+
+h1 {
+  color: #fff;
+  text-shadow: -2px 0 #e32235, 2px 0 #18aada;
+}
+
+.eyebrow {
+  color: #54c9f4;
+}
+
+form, .card {
+  background: #1b1b20;
+  border-color: #555;
+}
+
+button {
+  background: #c92638;
+}
+
+button:hover {
+  background: #a7192b;
+}
+
+.tab {
+  background: transparent;
+}
+
+.tab.active {
+  border-bottom-color: #25b8e4;
+}
+
+.poster, .placeholder {
+  background: repeating-linear-gradient(90deg, #24242a 0 25px, #38383e 25px 28px);
+}
+
+.placeholder::before {
+  content: "🎬";
+  font-size: 56px;
+}
+
+.card-body button + button {
+  margin-top: 8px;
+  background: #13627c;
+}
+
+.card-body button + button:hover {
+  background: #0f4e65;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+  margin: 20px 0;
+}
+.filters label {
+  display: grid;
+  gap: 6px;
+  flex: 1 1 150px;
+}
+.film-detail-button {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  text-align: left;
+}
+.film-detail-button:hover {
+  background: #303038;
+}
+.film-detail-button h3 {
+  padding: 14px 16px 0;
+}
+dialog {
+  width: min(600px, 92vw);
+  max-height: 85vh;
+  overflow: auto;
+  color: #fff;
+  background: #202027;
+  border: 1px solid #6c6c79;
+  border-radius: 12px;
+  padding: 24px;
+}
+dialog::backdrop {
+  background: rgba(0, 0, 0, .8);
+}
+.dialog-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 16px;
+}
+.dialog-header h2 {
+  margin-top: 0;
+}
+.stars {
+  display: flex;
+  flex-wrap: wrap;
+}
+.stars button {
+  padding: 4px;
+  color: #ffd35a;
+  background: transparent;
+  font-size: 32px;
+}
+.clear-rating {
+  margin-top: 10px;
+}

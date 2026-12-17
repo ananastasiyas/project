@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      Каталог фильмов
+    </title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js">
+    </script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>
+          Найдите фильм для вечера
+        </h1>
+        <p>
+          Ищите фильмы и отмечайте, что хотите посмотреть и что уже просмотрели.
+        </p>
+      </header>
+      <form id="search">
+        <label for="query">
+          Название фильма
+        </label>
+        <div class="row">
+          <input id="query" placeholder="Введите название">
+          <button type="submit">Найти</button>
+          <button type="button" id="show-all">Все фильмы</button>
+        </div>
+      </form>
+      <nav>
+        <button id="results" class="tab active">
+          Поиск
+        </button>
+        <button id="wanted" class="tab">Хочу посмотреть <span id="wanted-count">0</span></button>
+        <button id="watched" class="tab">Просмотрено <span id="watched-count">0</span></button>
+      </nav>
+      <section>
+        <div class="filters"><label>Жанр <input id="genre-filter" placeholder="Драма"></label><label>Год <input id="year-filter" type="number" min="1888" max="2100" placeholder="1997"></label><label>Страна <input id="country-filter" placeholder="Россия"></label><button type="button" id="reset-filters">Сбросить фильтры</button></div>
+        <div class="toolbar">
+          <h2 id="heading">
+            Результаты поиска
+          </h2>
+          <label>
+            Сортировка
+            <select id="sort">
+              <option value="default">
+                По умолчанию
+              </option>
+              <option value="year">
+                По году
+              </option>
+              <option value="name">
+                По названию
+              </option>
+            </select>
+          </label>
+        </div>
+        <p id="status" role="status">
+          Введите название фильма, чтобы начать поиск.
+        </p>
+        <div id="grid" class="grid">
+        </div>
+      </section>
+    </main>
+    <dialog id="film-dialog" aria-labelledby="detail-title"><div class="dialog-header"><h2 id="detail-title"></h2><button id="close-dialog" type="button" aria-label="Закрыть">✕</button></div><div id="detail-content"></div><fieldset><legend>Ваша оценка</legend><div id="stars" class="stars"></div><button type="button" id="clear-rating" class="clear-rating">Удалить оценку</button></fieldset></dialog>
+  </body>
+</html>
+
+
+
